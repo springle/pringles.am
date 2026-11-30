@@ -1,12 +1,12 @@
 {
  "v": 3,
- "gen": "2026-11-30T20:10:11Z",
+ "gen": "2026-11-30T21:00:59Z",
  "loc": "NYC",
  "model": "NBM 19Z",
  "initH": 14,
  "tzOff": -300,
- "head1": "GUSTY WINDS 3P–1A",
- "head2": "GUSTS TO 33 3P–1A · 56/35",
+ "head1": "GUSTY WINDS 4P–1A",
+ "head2": "GUSTS TO 33 4P–1A · 54/34",
  "ptype": "rain",
  "feels": [
   60.0,
