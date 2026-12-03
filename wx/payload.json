@@ -1,12 +1,12 @@
 {
  "v": 3,
- "gen": "2026-12-03T15:10:54Z",
+ "gen": "2026-12-03T16:00:39Z",
  "loc": "NYC",
  "model": "NBM 14Z",
  "initH": 9,
  "tzOff": -300,
  "head1": "QUIET AND CLEAR ALL DAY",
- "head2": "57/45 · UV 3 PK 12P",
+ "head2": "57/46 · UV 3 PK 12P",
  "ptype": "rain",
  "feels": [
   43.0,
