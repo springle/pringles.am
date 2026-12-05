@@ -1,12 +1,12 @@
 {
  "v": 3,
- "gen": "2026-12-05T04:10:18Z",
+ "gen": "2026-12-05T05:00:52Z",
  "loc": "NYC",
  "model": "NBM 03Z",
  "initH": 22,
  "tzOff": -300,
  "head1": "MORNING FOG",
- "head2": "CLEARS ~10A · 65/56",
+ "head2": "CLEARS ~10A · 66/56",
  "ptype": "rain",
  "feels": [
   56.0,
