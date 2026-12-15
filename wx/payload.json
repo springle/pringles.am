@@ -1,12 +1,12 @@
 {
  "v": 3,
- "gen": "2026-12-15T17:10:49Z",
+ "gen": "2026-12-15T18:01:00Z",
  "loc": "NYC",
  "model": "NBM 16Z",
  "initH": 11,
  "tzOff": -300,
- "head1": "RAIN 8P–1A",
- "head2": "UP TO 0.5″ · 80% 8P–1A · 64/58",
+ "head1": "RAIN 8P–2A",
+ "head2": "UP TO 0.48″ · 80% 8P–2A · 64/57",
  "ptype": "rain",
  "feels": [
   64.0,
