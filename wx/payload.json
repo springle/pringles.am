@@ -1,12 +1,12 @@
 {
  "v": 3,
- "gen": "2026-12-16T00:10:47Z",
+ "gen": "2026-12-16T01:00:36Z",
  "loc": "NYC",
  "model": "NBM 23Z",
  "initH": 18,
  "tzOff": -300,
- "head1": "RAIN 8P–2A",
- "head2": "UP TO 0.45″ · 85% 8P–2A · 62/37",
+ "head1": "MORNING FOG",
+ "head2": "62/37",
  "ptype": "rain",
  "feels": [
   62.0,
