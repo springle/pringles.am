@@ -1,12 +1,12 @@
 {
  "v": 3,
- "gen": "2026-12-25T00:10:29Z",
+ "gen": "2026-12-25T01:00:27Z",
  "loc": "NYC",
  "model": "NBM 23Z",
  "initH": 18,
  "tzOff": -300,
- "head1": "RAIN 8P–8A",
- "head2": "FLOOD WATCH TIL 7A · UP TO 1.02″",
+ "head1": "MORNING FOG",
+ "head2": "FLOOD WATCH TIL 7A · 62/30",
  "ptype": "rain",
  "feels": [
   62.0,
