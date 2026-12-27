@@ -1,12 +1,12 @@
 {
  "v": 3,
- "gen": "2026-12-27T17:11:00Z",
+ "gen": "2026-12-27T18:00:24Z",
  "loc": "NYC",
  "model": "NBM 16Z",
  "initH": 11,
  "tzOff": -300,
- "head1": "QUIET AND CLEAR ALL DAY",
- "head2": "FLOOD WATCH TIL TUE 7A · 48/40",
+ "head1": "RAIN ~2A",
+ "head2": "FLOOD WATCH TIL TUE 7A",
  "ptype": "rain",
  "feels": [
   44.0,
