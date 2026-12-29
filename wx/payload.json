@@ -1,11 +1,11 @@
 {
  "v": 3,
- "gen": "2026-12-29T04:10:48Z",
+ "gen": "2026-12-29T05:00:50Z",
  "loc": "NYC",
  "model": "NBM 03Z",
  "initH": 22,
  "tzOff": -300,
- "head1": "GUSTY WINDS 11–12P",
+ "head1": "GUSTY WINDS 12A–1P",
  "head2": "FLOOD WATCH TIL 7A",
  "ptype": "rain",
  "feels": [
